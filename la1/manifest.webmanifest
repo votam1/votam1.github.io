@@ -1,0 +1,14 @@
+{
+  "name": "TNG Lá 1 · Tra mã vấn đáp",
+  "short_name": "TNG Lá 1",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f7",
+  "theme_color": "#102e42",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
